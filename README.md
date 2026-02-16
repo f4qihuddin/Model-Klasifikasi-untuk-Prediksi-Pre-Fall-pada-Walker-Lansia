@@ -1,0 +1,2 @@
+# Model-Klasifikasi-untuk-Prediksi-Pre-Fall-pada-Walker-Lansia
+Proyek ini bertujuan membangun sebuah model machine learning yang akan digunakan untuk mengklasifikasikan data dari sensor IMU dan FSR yang terdapat pada alat bantu jalan lansia menjadi 3 kelas yaitu fall. pre-fall, dan normal. Model ini digunakan agar alat dapat menghasilkan prediksi real-time untuk mencegah kejadian jatuh pada lansia
